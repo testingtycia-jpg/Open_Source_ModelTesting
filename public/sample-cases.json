@@ -1,0 +1,210 @@
+﻿[
+    {
+        "id":  "a4db1642",
+        "fileName":  "TejSingh.zip",
+        "extractedAt":  "2026-12-26T15:07:49.790Z",
+        "method":  "Gemini Multimodal (gemini-3.5-flash-lite)",
+        "assets":  [
+
+                   ],
+        "extracted":  {
+                          "document_types_detected":  [
+                                                          "Notice for Appearance by the Police (Section 35(3) B.N.S.S.)",
+                                                          "Reasons of Arrest Memo"
+                                                      ],
+                          "police_station":  {
+                                                 "police_station_name":  "Cyber Police Station Cyber South West, Bhikaji Cama Place",
+                                                 "district":  "South-West District",
+                                                 "state_or_ut":  "New Delhi",
+                                                 "beat_number":  "Not mentioned",
+                                                 "contact_details":  "Contact No: +919971870229 Email: shocyber.sw@delhipolice.gov.in"
+                                             },
+                          "fir_registration_details":  {
+                                                           "fir_number":  "89/25",
+                                                           "year":  "2025",
+                                                           "fir_date_and_time":  "28/11/2025",
+                                                           "gd_or_dd_entry_number":  "Not mentioned",
+                                                           "gd_date_and_time":  "Not mentioned",
+                                                           "type_of_information":  "e-FIR",
+                                                           "investigating_officer":  "SI Jagdeep Nara, Police Station Cyber South West, Bhikaji Cama Place, New Delhi, #9999319300",
+                                                           "duty_officer_or_recorded_by":  "SI Jagdeep Nara"
+                                                       },
+                          "complainant_information":  {
+                                                          "name":  "Bhaskar S/o Sanjay Kashyap (Notice Addressee)",
+                                                          "parent_or_spouse_name":  "Sanjay Kashyap",
+                                                          "dob_or_age":  "Not mentioned",
+                                                          "nationality":  "Not mentioned",
+                                                          "occupation":  "Not mentioned",
+                                                          "address":  "R/o G-12, H-301/A, Sangam Vihar, New Delhi.",
+                                                          "phone_or_email":  "Not mentioned",
+                                                          "passport_or_id_details":  "Not mentioned"
+                                                      },
+                          "incident_details":  {
+                                                   "occurrence_date_from":  "Not mentioned",
+                                                   "occurrence_date_to":  "Not mentioned",
+                                                   "occurrence_day":  "Not mentioned",
+                                                   "occurrence_time_from":  "Not mentioned",
+                                                   "occurrence_time_to":  "Not mentioned",
+                                                   "information_received_date_time":  "Not mentioned",
+                                                   "reason_for_delay":  "Not mentioned",
+                                                   "place_of_occurrence":  "Not mentioned",
+                                                   "distance_and_direction_from_ps":  "Not mentioned",
+                                                   "outside_ps_limit_details":  "Not mentioned"
+                                               },
+                          "alleged_offence":  {
+                                                  "offence_summary":  "Investigation into cyber crime involving accused Vicky S/o Tej Singh, who used AXIS Bank A/C No. 925020048101154 of Hydrasip Bottlers OPC Private Limited company (006 GF Builders Scheme Omaxe Arcade Golf Link 1 Alpha Greater Noida UP and registered in the name of Horilal S/o Beniram Lodhi DOB: 1987-01-01 Makan No 38, ward No 3, Sambalpur, Gram Beltukari, Beltukri, Nawagarh, Bemetara, Chhattisgarh, 49134 A/C Linked Mail ID: Horilal124e@gmail.com Mob. No. 9958474960). The company infrastructure comprises a rented shop, furniture, and other necessary materials. The cheated fraud amount has not been recovered yet. The accused has no permanent residence in Delhi, and police custody is required for joint interrogation with co-accused persons and to trace the money and facts of the case.",
+                                                  "accused_details":  [
+                                                                          {
+                                                                              "name":  "Vicky",
+                                                                              "parentage_or_relation":  "S/o Tej Singh",
+                                                                              "age":  "40 Years",
+                                                                              "address":  "C/2/25 Gali No 6 Dayalpur Delhi PIN 110094",
+                                                                              "role_or_status":  "Accused / Arrested"
+                                                                          },
+                                                                          {
+                                                                              "name":  "Horilal",
+                                                                              "parentage_or_relation":  "S/o Beniram Lodhi",
+                                                                              "age":  "Not mentioned",
+                                                                              "address":  "Makan No 38, ward No 3, Sambalpur, Gram Beltukari, Beltukri, Nawagarh, Bemetara, Chhattisgarh, 49134",
+                                                                              "role_or_status":  "Account holder / Suspect"
+                                                                          }
+                                                                      ],
+                                                  "victim_or_deceased_details":  "Not mentioned",
+                                                  "properties_stolen_or_involved":  "AXIS Bank A/C No. 925020048101154 of Hydrasip Bottlers OPC Private Limited company; Fraudulent money not yet recovered.",
+                                                  "inquest_or_ud_case_no":  "Not mentioned"
+                                              },
+                          "applicable_legal_sections":  {
+                                                            "raw_sections_text":  "U/S 318(4)/319(2)/3(5)/61(2) BNS",
+                                                            "sections_list":  [
+                                                                                  {
+                                                                                      "act":  "BNS 2023",
+                                                                                      "section":  "318(4)",
+                                                                                      "brief_context":  "Cheating and dishonestly inducing delivery of property"
+                                                                                  },
+                                                                                  {
+                                                                                      "act":  "BNS 2023",
+                                                                                      "section":  "319(2)",
+                                                                                      "brief_context":  "Cheating by personation"
+                                                                                  },
+                                                                                  {
+                                                                                      "act":  "BNS 2023",
+                                                                                      "section":  "3(5)",
+                                                                                      "brief_context":  "Joint liability / Common intention"
+                                                                                  },
+                                                                                  {
+                                                                                      "act":  "BNS 2023",
+                                                                                      "section":  "61(2)",
+                                                                                      "brief_context":  "Criminal conspiracy"
+                                                                                  }
+                                                                              ]
+                                                        },
+                          "statements_and_other_records":  {
+                                                               "statements_summary":  "Notice issued under section 35(3) B.N.S.S. directing Bhaskar to appear on 01/08/2026 at 10:00 AM at Police Station Bhikaji Cama Place, New Delhi. Reasons of arrest recorded for accused Vicky under various grounds including non-recovery of cheated amount, lack of permanent residence in Delhi, need for joint interrogation with co-accused, and necessity to prevent destruction of evidence.",
+                                                               "arrest_and_custody_details":  "Reasons of Arrest memo prepared for Vicky S/o Tej Singh on 29/07/2026. Aadhar No 2012 4007 7026.",
+                                                               "seized_exhibits_and_evidence":  [
+                                                                                                    "AXIS Bank A/C No. 925020048101154 of Hydrasip Bottlers OPC Private Limited company",
+                                                                                                    "Rented shop, furniture, and other necessary materials linked to company infrastructure"
+                                                                                                ],
+                                                               "action_taken":  "Notice issued under section 35(3) B.N.S.S. to witness/suspect; Reasons of arrest documented for accused Vicky.",
+                                                               "dispatch_and_other_records":  "Notice No. 2041/SHO/Cyber Sw Dt. 30-07-2026"
+                                                           }
+                      }
+    },
+    {
+        "id":  "aad8b591",
+        "fileName":  "FIR-I.I.F.-I (1).pdf",
+        "extractedAt":  "2026-12-26T15:08:09.055Z",
+        "method":  "Gemini Multimodal (gemini-3.5-flash-lite)",
+        "assets":  [
+
+                   ],
+        "extracted":  {
+                          "document_types_detected":  [
+                                                          "FIR I.I.F.-I"
+                                                      ],
+                          "police_station":  {
+                                                 "police_station_name":  "MODEL TOWN",
+                                                 "district":  "NORTH WEST",
+                                                 "state_or_ut":  "DELHI",
+                                                 "beat_number":  "10",
+                                                 "contact_details":  "PS MODEL TOWN, MODEL TOWN, NORTH WEST, DELHI, INDIA, 8854005426, SATISH.16210198@DELHIPOLICE.GOV.IN"
+                                             },
+                          "fir_registration_details":  {
+                                                           "fir_number":  "0197",
+                                                           "year":  "2026",
+                                                           "fir_date_and_time":  "01/06/2026 02:55 hrs",
+                                                           "gd_or_dd_entry_number":  "015A",
+                                                           "gd_date_and_time":  "01/06/2026 03:06",
+                                                           "type_of_information":  "Written",
+                                                           "investigating_officer":  "SUDHIR KUMAR, INSPECTOR",
+                                                           "duty_officer_or_recorded_by":  "SHER SINGH, HC (HEAD CONSTABLE), No. 28010548"
+                                                       },
+                          "complainant_information":  {
+                                                          "name":  "SI (Sub-Inspector) SATISH KUMAR",
+                                                          "parent_or_spouse_name":  "Not mentioned",
+                                                          "dob_or_age":  "06/06/1994",
+                                                          "nationality":  "INDIA",
+                                                          "occupation":  "POLICE OFFICER",
+                                                          "address":  "PS MODEL TOWN, MODEL TOWN, NORTH WEST, DELHI, INDIA, 8854005426, SATISH.16210198@DELHIPOLICE.GOV.IN",
+                                                          "phone_or_email":  "8854005426",
+                                                          "passport_or_id_details":  "PIS No.16210198, Belt No.D/1414"
+                                                      },
+                          "incident_details":  {
+                                                   "occurrence_date_from":  "31/05/2026",
+                                                   "occurrence_date_to":  "31/05/2026",
+                                                   "occurrence_day":  "SUNDAY",
+                                                   "occurrence_time_from":  "21:00 hrs",
+                                                   "occurrence_time_to":  "21:00 hrs",
+                                                   "information_received_date_time":  "01/06/2026 02:55 hrs",
+                                                   "reason_for_delay":  "NO DELAY",
+                                                   "place_of_occurrence":  "ROAD BETWEEN E-210, MCD COLONY AND, CHOKOR PARK MCD COLONY, AZADPUR, DELHI",
+                                                   "distance_and_direction_from_ps":  "N/A, 1 Km(s)",
+                                                   "outside_ps_limit_details":  "Not mentioned"
+                                               },
+                          "alleged_offence":  {
+                                                  "offence_summary":  "A PCR call (Event ID 13465891) was received at 21:50:22 on 31/05/2026 stating that a person had been stabbed and was lying in a pool of blood near Vinayak Hospital, New Delhi. Upon inquiry, it was revealed that Sahil s/o Surender Singh, aged 25 years, was brought dead to Vinayak Hospital with multiple stab injuries (profuse bleeding, neck, chest, scapular region, etc.). The body was later shifted to BJRM Hospital mortuary, Jahangirpuri. The crime scene at the road between E-210 MCD Colony \u0026 Chokor Park was inspected by the crime team and FSL Rohini. Exhibits seized include a gauze cloth piece in a brown envelope, a cigarette butt with blood stains in a yellow envelope, a knife with suspected blood stains, a pair of white shoes, a white motorcycle (DL8SDR1742 Royal Enfield), and a black earphone. Enquiries revealed the deceased was attacked by Sahil @ Lalu s/o Bhagirath r/o C-109 Lal Bagh along with his associates.",
+                                                  "accused_details":  [
+                                                                          {
+                                                                              "name":  "Sahil @ Lalu",
+                                                                              "parentage_or_relation":  "s/o Bhagirath",
+                                                                              "age":  "Not mentioned",
+                                                                              "address":  "C-109 Lal Bagh, Delhi",
+                                                                              "role_or_status":  "Suspect / Accused"
+                                                                          }
+                                                                      ],
+                                                  "victim_or_deceased_details":  "Sahil s/o Surender Singh, aged 25 years, r/o H. No. 7/4, Tomar Colony Burari. Declared brought dead to Vinayak Hospital with multiple stab injuries and profuse bleeding. MLC No 2265/2026 dated 31.05.2026.",
+                                                  "properties_stolen_or_involved":  "Not mentioned",
+                                                  "inquest_or_ud_case_no":  "Not mentioned"
+                                              },
+                          "applicable_legal_sections":  {
+                                                            "raw_sections_text":  "THE BHARATIYA NYAYA SANHITA (BNS), 2023 103(1)/3(5)",
+                                                            "sections_list":  [
+                                                                                  {
+                                                                                      "act":  "THE BHARATIYA NYAYA SANHITA (BNS), 2023",
+                                                                                      "section":  "103(1)",
+                                                                                      "brief_context":  "Punishment for murder"
+                                                                                  },
+                                                                                  {
+                                                                                      "act":  "THE BHARATIYA NYAYA SANHITA (BNS), 2023",
+                                                                                      "section":  "3(5)",
+                                                                                      "brief_context":  "Joint liability / done with common intention"
+                                                                                  }
+                                                                              ]
+                                                        },
+                          "statements_and_other_records":  {
+                                                               "statements_summary":  "Based on PCR call and statement/rukka of SI Satish Kumar, noting multiple stab injuries on the deceased Sahil and inspection of the crime scene by FSL and crime team.",
+                                                               "arrest_and_custody_details":  "Not mentioned",
+                                                               "seized_exhibits_and_evidence":  [
+                                                                                                    "Gauze cloth piece in One brown colour envelope (Exhibits no 1)",
+                                                                                                    "One cigarette butt with blood stains in One yellow colour envelope (Exhibits no 3)",
+                                                                                                    "One knife having suspected blood stains found near place of incident at ground between G-1/5 Model Town 3rd \u0026 MCD store room MCD colony Azadpur",
+                                                                                                    "One pair of white shoes",
+                                                                                                    "One white motorcycle No. DL8SDR1742 make Royal Enfield",
+                                                                                                    "One black earphone"
+                                                                                                ],
+                                                               "action_taken":  "Registered the case and took up the investigation by Inspector Sudhir Kumar.",
+                                                               "dispatch_and_other_records":  "Special messenger ASI Varinder 336/NW dispatched along with M/Cycle DL1SAF 1123 to send copies to senior officers and JMFC."
+                                                           }
+                      }
+    }
+]

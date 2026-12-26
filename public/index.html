@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIR Structurer — 7-Section Case Extractor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">FIR</div>
+      <div>
+        <h1>FIR Structurer</h1>
+        <p class="subtitle">Extract &amp; organize bilingual FIRs, ZIPs, and arrest memos into 7 structured sections</p>
+      </div>
+    </div>
+    <div class="status-group">
+      <span id="geminiStatus" class="pill pill-muted">Checking AI...</span>
+      <span id="driveStatus" class="pill pill-muted">Checking Drive...</span>
+      <button id="apiKeyBtn" class="btn btn-ghost btn-sm" title="Optional Gemini API Key">API Key</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div id="dropzone" class="dropzone">
+        <input type="file" id="fileInput" accept=".pdf,.zip,.jpg,.jpeg,.png,.webp" hidden />
+        <div class="dropzone-icon">+</div>
+        <div class="dropzone-text">
+          <strong>Upload FIR File</strong>
+          <span>PDF, ZIP archive, or JPG/PNG scan</span>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="drive">Google Drive <span id="driveCount" class="badge">0</span></button>
+        <button class="tab" data-tab="cases">Saved Cases <span id="casesCount" class="badge">0</span></button>
+      </div>
+
+      <div id="driveTab" class="tab-panel active">
+        <div class="drive-controls">
+          <input id="folderInput" type="text" placeholder="Drive Folder ID or URL" />
+          <button id="loadDriveBtn" class="btn btn-secondary btn-sm">Sync</button>
+        </div>
+        <input id="driveSearch" class="search-input" type="search" placeholder="Filter Drive files..." />
+        <div id="driveList" class="file-list">
+          <div class="empty-mini">Loading Google Drive files...</div>
+        </div>
+      </div>
+
+      <div id="casesTab" class="tab-panel">
+        <input id="casesSearch" class="search-input" type="search" placeholder="Search FIR No, PS, name, section..." />
+        <div id="casesList" class="file-list">
+          <div class="empty-mini">No saved cases yet.</div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <div id="loadingOverlay" class="loading-overlay hidden">
+        <div class="spinner"></div>
+        <div id="loadingText">Extracting FIR document into 7 sections...</div>
+      </div>
+
+      <div id="emptyState" class="empty-state">
+        <div class="empty-card">
+          <h2>Ready to Extract FIR Records</h2>
+          <p>
+            Select any <strong>PDF</strong> or <strong>ZIP case archive</strong> from your connected Google Drive folder on the left,
+            or upload a local FIR scan/PDF to organize it into the 7 standard investigation sections:
+          </p>
+          <ol class="section-preview-list">
+            <li><strong>Police Station</strong> — District, PS name, Beat, Contact</li>
+            <li><strong>FIR Registration Details</strong> — FIR No., Year, GD/DD Entry, IO</li>
+            <li><strong>Complainant Information</strong> — Name, Age/DOB, Occupation, Address</li>
+            <li><strong>Incident Details</strong> — Occurrence Date/Time, Delay, Place</li>
+            <li><strong>Alleged Offence</strong> — Narrative, Accused, Victim, Property, MLC</li>
+            <li><strong>Applicable Legal Sections</strong> — Acts &amp; Sections (BNS/BNSS/IPC/Arms Act)</li>
+            <li><strong>Statements &amp; Other Records</strong> — Statements, Arrest Grounds, Exhibits, Action</li>
+          </ol>
+        </div>
+      </div>
+
+      <div id="caseView" class="case-view hidden">
+        <div class="case-header">
+          <div>
+            <div class="case-badges">
+              <span id="caseMethod" class="pill pill-info"></span>
+              <span id="caseDocTypes" class="doc-types"></span>
+            </div>
+            <h2 id="caseTitle">Case Title</h2>
+            <p id="caseMeta" class="case-meta"></p>
+          </div>
+          <div class="case-actions">
+            <button id="toggleSourceBtn" class="btn btn-secondary btn-sm">Source Pages (<span id="assetCount">0</span>)</button>
+            <button class="btn btn-secondary btn-sm" data-export="json">JSON</button>
+            <button class="btn btn-secondary btn-sm" data-export="csv">CSV</button>
+            <button class="btn btn-secondary btn-sm" data-export="markdown">Markdown</button>
+            <button id="printBtn" class="btn btn-primary btn-sm">Print / PDF</button>
+          </div>
+        </div>
+
+        <div id="sourceDrawer" class="source-drawer hidden">
+          <div class="source-drawer-header">
+            <strong>Source Document Pages</strong>
+            <button id="closeSourceBtn" class="btn btn-ghost btn-sm">Close</button>
+          </div>
+          <div id="sourceGallery" class="source-gallery"></div>
+        </div>
+
+        <div id="sectionsContainer" class="sections-grid"></div>
+      </div>
+    </main>
+  </div>
+
+  <div id="apiKeyModal" class="modal hidden">
+    <div class="modal-card">
+      <h3>Gemini API Key (Optional Override)</h3>
+      <p>The server checks <code>GEMINI_API_KEY</code> automatically. You can optionally enter a key here for this browser session.</p>
+      <input id="apiKeyInput" type="password" placeholder="AIza..." />
+      <div class="modal-actions">
+        <button id="cancelApiKeyBtn" class="btn btn-ghost btn-sm">Cancel</button>
+        <button id="saveApiKeyBtn" class="btn btn-primary btn-sm">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
